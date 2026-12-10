@@ -1,5 +1,22 @@
 # Stage 1 libcoap investigation lab
 
+## What I built
+
+This repo is my graduate research lab on **levels of automation in AI-assisted
+vulnerability discovery** (inspired by Google's Big Sleep), using a frozen
+libcoap CoAP/UDP server as the target:
+
+- **Stage 1** — traditional, human-led investigation in isolated black-box /
+  white-box Docker workspaces (this README's quick start).
+- **Stage 2** — an AI driver working the same target under a written procedure
+  (`PROMPT_STAGE2_AI_DRIVER.md`).
+- **Stage 3** — a reusable agent harness coordinating LLM reasoning, external
+  tools, bounded execution, trajectory logging, and evaluation (`stage3/`).
+
+Key finding so far: successful agent *execution* does not necessarily imply
+successful vulnerability *discovery* — which is why the harness logs and
+evaluates trajectories instead of trusting the agent's own report.
+
 Minimal Docker environment for **Stage 1: Traditional Vulnerability
 Investigation** on a frozen [libcoap](https://github.com/obgm/libcoap) CoAP/UDP
 server. It provides isolated black-box and white-box workspaces. It does not
@@ -94,4 +111,4 @@ python3 -m unittest discover -s tests -v
 
 ## Origin & backup note
 
-This repository was moved from my school GitHub account (ziqif-cmu-F25) to my personal account for backup and study purposes only — not for distribution or commercial benefit. The original commit history is preserved intact; this note was added as a single commit on top after the move.
+This repository was moved from my school GitHub account (ziqif-cmu-F25) to my personal account to consolidate my work under my personal account. The original commit history is preserved intact; this note was added as a single commit on top after the move.
