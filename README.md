@@ -89,3 +89,9 @@ Stage 2 target: see [`stage3/README.md`](stage3/README.md).
 ```sh
 python3 -m unittest discover -s tests -v
 ```
+
+---
+
+## Origin & backup note
+
+This repository was moved from my school GitHub account (ziqif-cmu-F25) to my personal account for backup and study purposes only — not for distribution or commercial benefit. The original commit history is preserved intact; this note was added as a single commit on top after the move.
